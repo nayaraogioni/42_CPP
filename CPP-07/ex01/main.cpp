@@ -45,6 +45,7 @@ int main()
 
 	// another type
 	std::string words[] = {"hello", "world"};
+	//std::cout << words[0] << " " << words[1] << std::endl;
 	::iter(words, 2, shout); // normal function
 	::iter(words, 2, print<std::string>);
 	std::cout << std::endl;
