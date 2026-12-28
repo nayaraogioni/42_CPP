@@ -2,6 +2,17 @@
 #include <string>
 #include "Array.hpp"
 
+class Awesome
+{
+public:
+	Awesome() : _n(42) {}
+	int get() const { return _n; }
+	void set(int n) { _n = n; }
+
+private:
+	int _n;
+};
+
 int main()
 {
 	// 1) empty
@@ -53,6 +64,12 @@ int main()
 	s[0] = "hello";
 	s[1] = "world";
 	std::cout << s[0] << " " << s[1] << std::endl;
+
+	Array<Awesome> objs(3);
+	std::cout << objs[0].get() << std::endl; // 42
+	Array<Awesome> copy(objs);
+	copy[0].set(7);
+	std::cout << objs[0].get() << " " << copy[0].get() << std::endl; // 42 7
 
 	return 0;
 }
