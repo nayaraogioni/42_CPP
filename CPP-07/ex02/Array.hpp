@@ -2,6 +2,8 @@
 #define ARRAY_HPP
 
 #include <cstddef> // NULL
+#include <cstdlib> // (eval main)
+#include <ctime>   // (eval main)
 #include <exception>
 
 template <typename T>
