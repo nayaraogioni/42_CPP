@@ -22,5 +22,14 @@ int main(void)
 	int y = 5;
 	std::cout << ::min(x, y) << std::endl;
 	std::cout << ::max(x, y) << std::endl;*/
+
+	/*float f = 2.5f;
+	float g = 8.5f;
+	std::cout << "f = " << f << ", g = " << g << std::endl;
+	std::cout << "min( f, g ) = " << ::min(f, g) << std::endl;
+	::swap(f, g);
+	std::cout << "f = " << f << ", g = " << g << std::endl;
+	std::cout << "min( f, g ) = " << ::min(f, g) << std::endl;*/
+
 	return 0;
 }
