@@ -65,6 +65,14 @@ int main()
 	s[1] = "world";
 	std::cout << s[0] << " " << s[1] << std::endl;
 
+	int *n = new int();
+	std::cout << "Subject test: " << * n << std::endl;
+	delete n;
+
+	//std::cout << "trying negative value: " << std::endl;
+	//Array<int> y(-1);
+
+
 	Array<Awesome> objs(3);
 	std::cout << objs[0].get() << std::endl; // 42
 	Array<Awesome> copy(objs);

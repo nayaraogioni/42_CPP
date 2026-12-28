@@ -9,27 +9,27 @@
 template <typename T>
 class Array
 {
-public:
-	Array();				   // empty
-	Array(unsigned int n);	   // number of elements
-	Array(Array const &other); // copy
-	~Array();
-	Array &operator=(Array const &other);
-
-	T &operator[](unsigned int index);
-	T const &operator[](unsigned int index) const;
-
-	unsigned int size() const;
-
-	class OutOfBoundsException : public std::exception
-	{
 	public:
-		virtual const char *what() const throw();
-	};
+		Array();				   // empty
+		Array(unsigned int n);	   // array of n elements initialized by default
+		Array(Array const &other); // copy
+		~Array();
+		Array &operator=(Array const &other);
 
-private:
-	T *_data;
-	unsigned int _size;
+		T &operator[](unsigned int index);
+		T const &operator[](unsigned int index) const;
+
+		unsigned int size() const;
+
+		class OutOfBoundsException : public std::exception
+		{
+			public:
+				virtual const char *what() const throw();
+		};
+
+	private:
+		T *_data;
+		unsigned int _size;
 };
 
 #include "Array.tpp"
