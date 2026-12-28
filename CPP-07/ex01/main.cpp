@@ -27,13 +27,13 @@ int main()
 	int nums[] = {1, 2, 3, 4, 5};
 	std::size_t n = sizeof(nums) / sizeof(nums[0]);
 
-	std::cout << "antes:  ";
+	std::cout << "before:  ";
 	::iter(nums, n, print<int>); // instantiated template, const&
 	std::cout << std::endl;
 
 	::iter(nums, n, increment<int>); // instantiated template, ref non-const
 
-	std::cout << "depois: ";
+	std::cout << "after: ";
 	::iter(nums, n, print<int>);
 	std::cout << std::endl;
 
@@ -44,7 +44,7 @@ int main()
 	// ::iter(fixed, 3, increment<int const>);  // uncomment: must FAIL during compilation
 
 	// another type
-	std::string words[] = {"ola", "mundo"};
+	std::string words[] = {"hello", "world"};
 	::iter(words, 2, shout); // normal function
 	::iter(words, 2, print<std::string>);
 	std::cout << std::endl;
